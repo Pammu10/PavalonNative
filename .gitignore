@@ -4,6 +4,8 @@ server/node_modules/
 
 # Ignore .next build folder in client
 pavalononline/.next/
+pavalononline/.expo/
+pavalononline/.vscode/
 
 pavalononline/.env
 server/.env
