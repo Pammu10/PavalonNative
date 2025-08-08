@@ -1,0 +1,9 @@
+# Ignore node_modules in client and server
+pavalononline/node_modules/
+server/node_modules/
+
+# Ignore .next build folder in client
+pavalononline/.next/
+
+pavalononline/.env
+server/.env
